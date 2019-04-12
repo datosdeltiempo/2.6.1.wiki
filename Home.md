@@ -21,4 +21,6 @@
 
 11.- No permitimos la comercializacion de este programa. No hay Crack's ni seriales.
 
-Propiedad exclusiva de Carlos Mugas. Email: www.riotercero.tk/radit.php Lunes 17 de Octubre de 2016
+Propiedad exclusiva de Carlos Mugas. www.riotercero.tk/radit.php 
+
+Lunes 17 de Octubre de 2016
