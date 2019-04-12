@@ -1,4 +1,5 @@
 # DATOS DEL TIEMPO EN TU RADIO
+
 1.- Este programa se distribuye de forma gratuita, desde la pagina www.riotercero.tk/radit.php donde puede acceder a videos tutoriales para el uso del programa y un servicio de asistencia. 
 
 2.- Como todo lo gratis no se hace responsable del mal uso en sus PC, todo daño causado corre por cuenta propia del usuario quiera instalarlo. 
